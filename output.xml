@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.0 on win32)" generated="2026-03-20T17:35:43.747257" rpa="false" schemaversion="5">
+<suite id="s1" name="Agnos Tests" source="D:\agnostest\agnos_tests">
+<suite id="s1-s1" name="Valid Login" source="D:\agnostest\agnos_tests\valid_login.robot">
+<test id="s1-s1-t1" name="Valid Login" line="9">
+<kw name="Open Browser To Login Page" owner="login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:43.963939" level="INFO">Opening browser 'Chrome' to base url 'https://dev.app.agnoshealth.com/ai_dashboard/login'.</msg>
+<arg>${LOGIN URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-20T17:35:43.963616" elapsed="1.993257"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-20T17:35:45.957116" elapsed="0.035267"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-03-20T17:35:45.992585" elapsed="0.000255"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="login">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:46.997506" level="INFO">Page title is 'Agnos'.</msg>
+<arg>Agnos</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-03-20T17:35:45.993239" elapsed="1.004413"/>
+</kw>
+<status status="PASS" start="2026-03-20T17:35:45.993003" elapsed="1.004766"/>
+</kw>
+<status status="PASS" start="2026-03-20T17:35:43.962775" elapsed="3.035057"/>
+</kw>
+<kw name="Input Username" owner="login">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:46.998894" level="INFO">Typing text 'test@gmail.com' into text field 'Email'.</msg>
+<arg>Email</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:35:46.998536" elapsed="3.095133"/>
+</kw>
+<arg>test@gmail.com</arg>
+<status status="PASS" start="2026-03-20T17:35:46.998190" elapsed="3.095626"/>
+</kw>
+<kw name="Input Password" owner="login">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:50.094732" level="INFO">Typing text '12345' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:35:50.094426" elapsed="3.060651"/>
+</kw>
+<arg>12345</arg>
+<status status="PASS" start="2026-03-20T17:35:50.094156" elapsed="3.061074"/>
+</kw>
+<kw name="Submit Credentials" owner="login">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:53.157165" level="INFO">Clicking button 'Sign in'.</msg>
+<arg>Sign in</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:35:53.155808" elapsed="4.060638"/>
+</kw>
+<status status="PASS" start="2026-03-20T17:35:53.155553" elapsed="4.061041"/>
+</kw>
+<kw name="Welcome Page Should Be Open" owner="login">
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:58.222597" level="INFO">Current location is 'https://dev.app.agnoshealth.com/ai_dashboard'.</msg>
+<arg>${WELCOME URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2026-03-20T17:35:57.217402" elapsed="1.005334"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:59.226814" level="INFO">Page title is 'Agnos'.</msg>
+<arg>Agnos</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-03-20T17:35:58.222914" elapsed="1.004040"/>
+</kw>
+<status status="PASS" start="2026-03-20T17:35:57.217039" elapsed="2.010028"/>
+</kw>
+<kw name="Click Download" owner="login">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:35:59.228005" level="INFO">Clicking button 'Download'.</msg>
+<arg>Download</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:35:59.227817" elapsed="4.082122"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:36:03.310370" level="INFO">Clicking button 'ยืนยัน'.</msg>
+<arg>ยืนยัน</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:36:03.310163" elapsed="4.066464"/>
+</kw>
+<status status="PASS" start="2026-03-20T17:35:59.227507" elapsed="8.149273"/>
+</kw>
+<kw name="Click Tab" owner="login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:36:07.377681" level="INFO">Clicking element 'xpath=//*[text()="Open"]'.</msg>
+<arg>xpath=//*[text()="${tab_name}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:36:07.377402" elapsed="2.043680"/>
+</kw>
+<arg>Open</arg>
+<status status="PASS" start="2026-03-20T17:36:07.377109" elapsed="2.044114"/>
+</kw>
+<kw name="Click Tab" owner="login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:36:09.422003" level="INFO">Clicking element 'xpath=//*[text()="In progress"]'.</msg>
+<arg>xpath=//*[text()="${tab_name}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:36:09.421799" elapsed="2.047180"/>
+</kw>
+<arg>In progress</arg>
+<status status="PASS" start="2026-03-20T17:36:09.421530" elapsed="2.047618"/>
+</kw>
+<kw name="Click Tab" owner="login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:36:11.470227" level="INFO">Clicking element 'xpath=//*[text()="Completed"]'.</msg>
+<arg>xpath=//*[text()="${tab_name}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:36:11.469889" elapsed="2.069576"/>
+</kw>
+<arg>Completed</arg>
+<status status="PASS" start="2026-03-20T17:36:11.469548" elapsed="2.070067"/>
+</kw>
+<kw name="Click Tab" owner="login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:36:13.540612" level="INFO">Clicking element 'xpath=//*[text()="Open"]'.</msg>
+<arg>xpath=//*[text()="${tab_name}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-20T17:36:13.540412" elapsed="2.060511"/>
+</kw>
+<arg>Open</arg>
+<status status="PASS" start="2026-03-20T17:36:13.540124" elapsed="2.061010"/>
+</kw>
+<kw name="Click Date" owner="login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-20T17:36:15.602042" level="INFO">Clicking element 'xpath=//*[text()="Last year 2025"]'.</msg>
+<msg time="2026-03-20T17:36:17.676709" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-29.png"&gt;&lt;img src="selenium-screenshot-29.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-20T17:36:17.676901" level="FAIL">Element with locator 'xpath=//*[text()="Last year 2025"]' not found.</msg>
+<arg>xpath=//*[text()="${tab_date}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-03-20T17:36:15.601801" elapsed="2.077243">Element with locator 'xpath=//*[text()="Last year 2025"]' not found.</status>
+</kw>
+<arg>Last year 2025</arg>
+<status status="FAIL" start="2026-03-20T17:36:15.601485" elapsed="2.077726">Element with locator 'xpath=//*[text()="Last year 2025"]' not found.</status>
+</kw>
+<kw name="Click Log out" owner="login">
+<status status="NOT RUN" start="2026-03-20T17:36:17.679512" elapsed="0.000098"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-20T17:36:17.679910" elapsed="3.170089"/>
+</kw>
+<status status="FAIL" start="2026-03-20T17:35:43.961791" elapsed="36.888460">Element with locator 'xpath=//*[text()="Last year 2025"]' not found.</status>
+</test>
+<doc>A test suite with a single test for valid login.
+
+This test has a workflow that is created using keywords in
+the imported resource file.</doc>
+<status status="FAIL" start="2026-03-20T17:35:43.785109" elapsed="37.066117"/>
+</suite>
+<status status="FAIL" start="2026-03-20T17:35:43.748652" elapsed="37.103562"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Agnos Tests" id="s1" pass="0" fail="1" skip="0">Agnos Tests</stat>
+<stat name="Valid Login" id="s1-s1" pass="0" fail="1" skip="0">Agnos Tests.Valid Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
